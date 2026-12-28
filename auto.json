@@ -6,12 +6,16 @@
       "url": "https://heiliaozyapi.com/api.php/provide/vod/"
     },
     {
+      "name": "🎬360 资源",
+      "url": "https://360zyzz.com/api.php/provide/vod/"
+    },
+    {
       "name": "金鹰",
       "url": "https://jyzyapi.com/provide/vod/"
     },
     {
-      "name": "🎬360 资源",
-      "url": "https://360zyzz.com/api.php/provide/vod/"
+      "name": "滴滴资源站",
+      "url": "https://api.ddapi.cc/api.php/provide/vod/"
     },
     {
       "name": "豆豆资源站",
@@ -26,10 +30,6 @@
       "url": "https://api.guangsuapi.com/api.php/provide/vod/"
     },
     {
-      "name": "🎬红牛资源",
-      "url": "https://www.hongniuzy2.com/api.php/provide/vod/"
-    },
-    {
       "name": "虎牙",
       "url": "https://www.huyaapi.com/api.php/provide/vod/"
     },
@@ -38,8 +38,12 @@
       "url": "https://api.zuidapi.com/api.php/provide/vod/"
     },
     {
-      "name": "滴滴资源站",
-      "url": "https://api.ddapi.cc/api.php/provide/vod/"
+      "name": "🎬U酷影视",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod/"
+    },
+    {
+      "name": "🎬红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/"
     },
     {
       "name": "大X子资源站",
@@ -58,36 +62,40 @@
       "url": "https://caiji.moduapi.cc/api.php/provide/vod/"
     },
     {
-      "name": "🎬U酷影视",
-      "url": "https://api.ukuapi88.com/api.php/provide/vod/"
+      "name": "魔都",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod/"
     },
     {
       "name": "牛牛资源",
       "url": "https://api.niuniuzy.me/api.php/provide/vod/"
     },
     {
-      "name": "魔都",
-      "url": "https://www.mdzyapi.com/api.php/provide/vod/"
-    },
-    {
       "name": "茅台资源站",
       "url": "https://mtzy5.com/api.php/provide/vod/"
+    },
+    {
+      "name": "360",
+      "url": "https://360zy.com/api.php/provide/vod/"
+    },
+    {
+      "name": "天涯影视资源站",
+      "url": "https://tyyszyapi.com/api.php/provide/vod/"
     },
     {
       "name": "🎬暴风资源",
       "url": "https://bfzy2.tv/api.php/provide/vod/"
     },
     {
-      "name": "豪华",
-      "url": "https://haohuazy.com/api.php/provide/vod/"
+      "name": "爱奇艺",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod/"
     },
     {
       "name": "越南资源站",
       "url": "https://api.vnzyz.com/api.php/provide/vod/"
     },
     {
-      "name": "天涯影视资源站",
-      "url": "https://tyyszyapi.com/api.php/provide/vod/"
+      "name": "豪华",
+      "url": "https://haohuazy.com/api.php/provide/vod/"
     },
     {
       "name": "🎬豪华资源",
@@ -142,16 +150,12 @@
       "url": "https://api.xiaojizy.live/provide/vod/"
     },
     {
-      "name": "老色X资源站",
-      "url": "https://apilsbzy1.com/api.php/provide/vod/"
-    },
-    {
       "name": "桃花资源站",
       "url": "https://thzy1.me/api.php/provide/vod/"
     },
     {
-      "name": "黄色仓库资源",
-      "url": "https://hsckzy888.com/api.php/provide/vod/"
+      "name": "老色X资源站",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/"
     },
     {
       "name": "艾旦",
@@ -160,18 +164,6 @@
     {
       "name": "番茄资源站",
       "url": "https://fqzy.me/api.php/provide/vod/"
-    },
-    {
-      "name": "辣椒",
-      "url": "https://apilj.com/api.php/provide/vod/"
-    },
-    {
-      "name": "360",
-      "url": "https://360zy.com/api.php/provide/vod/"
-    },
-    {
-      "name": "爱奇艺",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod/"
     }
   ],
   "liveSources": [
